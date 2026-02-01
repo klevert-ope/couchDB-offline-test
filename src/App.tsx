@@ -1,4 +1,5 @@
-import { DatabaseProvider, useDatabase } from './contexts/DatabaseContext';
+import { DatabaseProvider } from './contexts/DatabaseProvider';
+import { useDatabase } from './hooks/useDatabase';
 import { UserList } from './components/UserList';
 import { SyncStatus } from './components/SyncStatus';
 import './App.css';
