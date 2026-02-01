@@ -1,6 +1,6 @@
 # CouchDB/PouchDB Offline Sync Demo
 
-A high-level implementation demonstrating offline-first data synchronization between PouchDB (local) and CouchDB (remote) using React and TypeScript.
+A demonstrating offline-first data synchronization between PouchDB (local) and CouchDB (remote) using React and TypeScript.
 
 ## Features
 
@@ -54,32 +54,6 @@ npm run dev
 ```
 
 The application will be available at `http://localhost:5173`
-
-## Project Structure
-
-```
-src/
-├── types/              # TypeScript type definitions
-│   ├── User.ts
-│   ├── SyncStatus.ts
-│   └── DatabaseConfig.ts
-├── services/           # Business logic layer
-│   ├── database.service.ts
-│   ├── user.service.ts
-│   └── sync/
-│       └── sync.manager.ts
-├── hooks/              # Custom React hooks
-│   └── useNetworkStatus.ts
-├── contexts/           # React contexts
-│   └── DatabaseContext.tsx
-├── components/         # React components
-│   ├── UserList.tsx
-│   ├── UserForm.tsx
-│   ├── UserCard.tsx
-│   └── SyncStatus.tsx
-├── App.tsx            # Main app component
-└── main.tsx           # Entry point
-```
 
 ## Usage
 
@@ -139,6 +113,3 @@ npm run build
 
 The built files will be in the `dist` directory.
 
-## License
-
-MIT
